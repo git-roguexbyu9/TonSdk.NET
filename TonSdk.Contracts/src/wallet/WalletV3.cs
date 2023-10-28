@@ -78,7 +78,7 @@ namespace TonSdk.Contracts.Wallet {
         public ExternalInMessage CreateDeployMessage() {
             var bodyBuilder = new CellBuilder()
                 .StoreUInt(_subwalletId, 32)
-                .StoreInt(-1, 32)
+                .StoreInt(-1L, 32)
                 .StoreUInt(0, 32); // seqno = 0
 
             return new ExternalInMessage(new ExternalInMessageOptions {
